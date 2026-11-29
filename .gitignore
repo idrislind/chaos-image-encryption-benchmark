@@ -1,0 +1,38 @@
+.venv/
+__pycache__/
+datasets/
+downloads/
+results/
+metadata/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dataset and experiment outputs
+datasets/
+results/
+logs/
+
+# Archives
+*.zip
+*.tar.gz
+
+# Security
+.env
+.env.*
+*.pem
+*.key
+*.p12
+keys/
+secrets/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
